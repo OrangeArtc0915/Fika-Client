@@ -15,6 +15,10 @@
 
 在 [Releases](../../releases) 页面下载 `Fika-Client-Config-v2.8.1.exe`，下载后重命名为 `Fika客户端配置.exe` 即可使用。
 
+## 相关仓库
+
+- 服务端配置工具：https://github.com/Server-Core-Mananger/Fika-Server
+
 ## 使用
 
 1. 把 `Fika客户端配置.exe` 放到 SPT 根目录（与 `SPT_Runtime` 文件夹同一层）。
